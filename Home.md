@@ -1,1 +1,1 @@
-Welcome to the Thaumcraft_Return_of_the_ancients wiki!
+Welcome to the Thaumcraft: Return of the ancients wiki!
