@@ -5,3 +5,5 @@ In the ancient world, all hits have a 50℅ chance to penetrate armor, this is d
 
 Positive effects  
 All mobs receive the speed effect of level 2, this can be configured in (Difficulty Settings -> speedAmplifier), the effect is not added to the boss, this can be configured in (Difficulty Settings -> iaAddSpeedEffectToBoss)
+
+***
