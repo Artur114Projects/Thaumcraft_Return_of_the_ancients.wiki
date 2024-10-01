@@ -10,4 +10,4 @@ All mobs receive the speed effect of level 2, this can be configured in (Difficu
 the effect is not added to the boss, this can be configured in (Difficulty Settings -> iaAddSpeedEffectToBoss)
 
 # Generation
-
+## Portal
