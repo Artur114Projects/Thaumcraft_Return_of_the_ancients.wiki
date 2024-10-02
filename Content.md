@@ -7,3 +7,4 @@ replaces ancient stone blocks, activates when there is a player in a 3v3 and 1vy
 ### Primal blade
 just a sword, which is basically an axe with 0 mining efficiency,  
 attack speed and damage can be adjusted in (Any -> primalBladeDamage and Any -> primalBladeSpeed)
+### Soul connection stone
