@@ -9,6 +9,12 @@ by default 0, the value 1 is ~45℅ 1.5 is ~40℅ -0.75 is ~55℅ -0.5 is ~60℅
 All mobs receive the speed effect of level 2, this can be configured in (Difficulty Settings -> speedAmplifier),  
 the effect is not added to the boss, this can be configured in (Difficulty Settings -> iaAddSpeedEffectToBoss)
 
+## Filtering items
+at the moment you can take items only from mods thaumcraft, baubles,   
+can be configured in (PortalSettings -> modId - there should be written modid mods),   
+if you have items from mods that are not in the list, then you will not be allowed if you somehow bring unacceptable items into the ancient world,   then you will be given 30 seconds to remove them from your inventory, otherwise you will die.   
+All this can be disabled in (PortalSettings -> checkItems).
+
 # Generation
 ## Portal
 Appears from -500 to 500 chunks on x and z, can be configured in   
