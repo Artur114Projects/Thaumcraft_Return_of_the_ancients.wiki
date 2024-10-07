@@ -15,5 +15,14 @@ how many ticks does it take for the incinerator to activate
 # Client Settings
 ## useStaticImageOnLoadingGui
 replaces gif in gui downloads with static image
-![Image on gui](https://cdn.modrinth.com/data/HxXnTnZF/images/2107c3ab552a606566c1d431b5327854610a98df.png)
-# Portal generate settings
+# Portal settings
+## isGen
+if the value is false then the portal will not be generated
+## isRandomGenerate
+if true then the portal will be generated randomly
+### generationRange
+generation radius in chunks, works if isRandomGenerate = true (does not work correctly)
+### chunkX & chunkZ
+works if isRandomGenerate = false, settings for the generation location in chunks
+## y
+The degree of penetration of the portal into the ground
