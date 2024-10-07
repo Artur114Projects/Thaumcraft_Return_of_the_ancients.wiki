@@ -11,3 +11,4 @@ the effect is not added to the boss, this can be configured in (Difficulty Setti
 
 # Generation
 ## Portal
+Appears from -500 to 500 chunks on x and z, can be configured in (PortalSettings -> generationRange AT THE MOMENT IT DOESN'T WORK CORRECTLY)
