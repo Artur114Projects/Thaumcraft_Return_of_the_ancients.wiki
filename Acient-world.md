@@ -18,4 +18,4 @@ All this can be disabled in (PortalSettings -> checkItems).
 # Generation
 ## Portal
 Appears from -500 to 500 chunks on x and z, can be configured in   
-(PortalSettings -> generationRange AT THE MOMENT IT DOESN'T WORK CORRECTLY)
+(PortalSettings -> generationRange)
