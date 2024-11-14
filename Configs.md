@@ -21,7 +21,7 @@ if the value is false then the portal will not be generated
 ## isRandomGenerate
 if true then the portal will be generated randomly
 ### generationRange
-generation radius in chunks, works if isRandomGenerate = true (does not work correctly)
+generation radius in chunks, works if isRandomGenerate = true
 ### chunkX & chunkZ
 works if isRandomGenerate = false, settings for the generation location in chunks
 ## y
